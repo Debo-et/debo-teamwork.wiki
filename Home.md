@@ -15,6 +15,30 @@ Small-scale Hadoop users.
 
 That initiative became Debo — a community-focused, developer-friendly Hadoop Cluster Management System.
 
+🚧 Incubation Status
+Debo is currently an independent open-source project under active development.
+
+While not yet part of the Apache Incubator, we have initiated early discussions with members of the ASF community. The feedback acknowledged the project's potential but emphasized the need to meet key incubation prerequisites, including:
+
+A broader contributor base and active community participation
+
+Adoption of open governance aligned with ASF principles
+
+Minimum of 3 active ASF members or mentors (P/PMC) to vote on official releases
+
+We are actively working to grow the contributor community and improve governance practices in order to meet these standards.
+
+📝 ASF Incubation Discussion Thread:
+https://lists.apache.org/thread/bp0rqvf4xvmdb3n1m2fzhwym95841s5v
+
+📌 Key goals moving forward:
+
+Align with ASF-compatible licensing and contribution models
+
+Foster community-driven development and mentorship
+
+Open the door for potential incubation proposal once the foundation is solid
+
 2. 🌍 Why the Name “Debo”?
 The name Debo comes from an Ethiopian cultural tradition. In Ethiopia, Debo is a communal labor system where members of a community come together to work on tasks like farming, building homes, or harvesting crops — always with the understanding that cooperation today will be reciprocated in the future.
 
